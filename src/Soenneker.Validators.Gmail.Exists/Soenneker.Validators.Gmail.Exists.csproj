@@ -47,7 +47,7 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2194" />
+        <PackageReference Include="Soenneker.Utils.HttpClientCache" Version="11.0.2195" />
         <PackageReference Include="Soenneker.Utils.RateLimiting.Factory" Version="11.0.1282" />
         <PackageReference Include="Soenneker.Validators.Validator" Version="11.0.758" />
     </ItemGroup>
