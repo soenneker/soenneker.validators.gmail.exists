@@ -36,7 +36,8 @@ public sealed class GmailExistsValidator : Validator.Validator, IGmailExistsVali
             _interval = TimeSpan.FromMilliseconds(intervalMs.Value);
         else
         {
-            Logger.LogDebug("{key} config was not set, defaulting to 3000ms rate limiting interval", key);
+            if (Logger.IsEnabled(LogLevel.Debug))
+                Logger.LogDebug("{key} config was not set, defaulting to 3000ms rate limiting interval", key);
             _interval = TimeSpan.FromMilliseconds(3000);
         }
     }
